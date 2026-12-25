@@ -232,4 +232,6 @@ and the copilot pushes job match summaries to your phone automatically.
 
 ## License
 
-MIT License — free to use with attribution.
+© 2026 Prateek Gaur. All rights reserved.
+
+This repository is public so that employers and clients can view my work. Please ask before copying or reusing any part of it.
